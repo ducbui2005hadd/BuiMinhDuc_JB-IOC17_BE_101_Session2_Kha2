@@ -1,0 +1,11 @@
+Các lệnh thực hành (dùng trong terminal psql)
+a. Xem danh sách database:
+\l
+
+b. Xem danh sách schema:
+\dn
+
+c. Xem cấu trúc 3 bảng:
+\d Students
+\d Courses
+\d Enrollments
